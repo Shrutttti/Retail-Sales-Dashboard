@@ -1,5 +1,4 @@
-DATA ANALYSIS ON US CONSUMER DATA
-
+Data Analysis for Retails sales datatest 
 
 About the Data:
 Retail dataset of a global superstore for 4 years.
@@ -27,6 +26,7 @@ New DAX Measures created for KPI:
 
 4) Filters Dashboard: Sales Year and State 
 5) Slicers: Product category
+
 
 
 
